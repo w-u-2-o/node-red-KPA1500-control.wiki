@@ -4,10 +4,6 @@
 
 KPA1500 amplifier remote control for node-red on Windows.
 
-SCREENSHOTS
-
-Screenshots can be found in the Github Wiki entry for this repository.
-
 REVISION 2
 
 Changed from TCP/IP to UDP for communications. This allows for multiple connections, and for the Elecraft KPA1500 Remote Control application to run concurrently should it be necessary.

@@ -36,7 +36,7 @@ There are two polling loops, a high speed (approx. 10Hz/command) loop for things
 
 The amp is incredibly picky about batches of commands coming in and will often respond with garbled messages when presented with long strings of commands. Therefore the commands are metered out in a closed loop fashion with no command going until the answer to the previous command has been received. Low speed commands are also carefully interspersed with high speed commands so that the various gauges and readouts will be as smooth as possible.
 
-The UI cheats a litle when the amp is in standby. Normally input RF power is not reported on the FWD power gauge in standby, but this is handled in the flow.
+The UI cheats a little when the amp is in standby. Normally input RF power is not reported on the FWD power gauge in standby, but this is handled in the flow.
 
 The contents of the KPA LCD display are shown. The code checks for OVR (soft fault) and FAULT (hard fault) messages. OVR messages are shown with a yellow (caution) background, FAULT messages are shown with a red (warning) background. This was initially added as a convenient way of displaying additional ATU status, but also proved to be a better way of displaying fault status. Hard fault reset occurs by changing the amp back to operate mode just as it does on the front panel.
 

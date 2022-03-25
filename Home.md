@@ -14,7 +14,7 @@ Changed from TCP/IP to UDP for communications. This allows for multiple connecti
 
 Added polling for ATU functions to the low speed polling loop.
 
-Increased polling rate from 20 messages per second to 50 messages per second in order to accomodate the additional polling commands and to further smooth gauge behavior. The KPA1500 has accepted this rate over UDP with no difficulty.
+Increased polling rate from 20 messages per second to 50 messages per second in order to accommodate the additional polling commands and to further smooth gauge behavior. The KPA1500 has accepted this rate over UDP with no difficulty.
 
 Added controls for ATU inline/bypass and ATU tune stop/start. As with the other controls, status is obtained an displayed by polling the amp for its true state, not assuming that state was obtained.
 

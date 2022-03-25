@@ -40,7 +40,7 @@ The UI cheats a little when the amp is in standby. Normally input RF power is no
 
 The contents of the KPA LCD display are shown. The code checks for OVR (soft fault) and FAULT (hard fault) messages. OVR messages are shown with a yellow (caution) background, FAULT messages are shown with a red (warning) background. This was initially added as a convenient way of displaying additional ATU status, but also proved to be a better way of displaying fault status. Hard fault reset occurs by changing the amp back to operate mode just as it does on the front panel.
 
-There is a link-in node to accept commands from other flows. These are also metered into the amp stream. This allows other flows to effect control such as for band switching or station macro operations.
+There is a link-in node to accept commands from other flows. These are also metered into the outgoing command stream. This allows other flows to effect control for band switching or station macro operations.
 
 There is a link-out node to send ATU tune-complete (FL) responses to station macro operations. It's worth noting I have used this to create a fully automated tune macro with Thetis SDR software: click the tune macro button and Thetis and the ATU complete a tune operation fully autonomously.
 
